@@ -1,0 +1,14 @@
+
+Job Title: SQL and Python Developer
+
+We are looking for a developer with experience in
+ application development and Python programming.
+
+Required skills:
+- Python
+- SQL
+- Spring Boot
+- REST API
+- Git
+- Azure
+- PostgreSQL
