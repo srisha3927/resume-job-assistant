@@ -87,3 +87,13 @@ The goal is to build a practical AI-powered product that goes beyond basic resum
 
 The project will be developed incrementally, with a focus on practical AI integration, modular backend development, and real-world application architecture.
 
+## Setup
+
+1. Clone the repository.
+2. Create a `documents` folder in the project root if it does not exist.
+3. Place your personal resume PDF inside the `documents` folder.
+4. Update `RESUME_LOCATION` in your local `.env` file.
+5. Add your job description in `documents/job_description.txt`.
+6. Configure your Groq API key in `.env`.
+
+**Note:** Personal resumes and `.env` files are excluded from Git to protect privacy and sensitive information.
