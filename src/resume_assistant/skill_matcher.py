@@ -1,7 +1,7 @@
 
 import re
 from pathlib import Path
-from resume_reader import extract_resume_text
+from .resume_reader import extract_resume_text
 
 
 def extract_required_skills(job_description):

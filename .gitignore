@@ -16,3 +16,6 @@ target/
 # Secrets and personal data
 *.pem
 *.key
+
+# Personal resume documents
+/documents/*.pdf

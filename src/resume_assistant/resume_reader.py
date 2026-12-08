@@ -28,20 +28,3 @@ def extract_resume_text(pdf_path: str) -> str:
     return "\n\n".join(extracted_pages)
 
 
-if __name__ == "__main__":
-    pdf_path = input("Enter the path to your resume PDF: ").strip().strip('"')
-
-    try:
-        resume_text = extract_resume_text(pdf_path)
-
-        if resume_text:
-            print("\n--- Extracted Resume Text ---\n")
-            print(resume_text)
-            print("\n--- Extraction completed successfully ---")
-        else:
-            print("No text was extracted. The PDF may be scanned or image-based.")
-
-    except (FileNotFoundError, ValueError) as error:
-        print(f"Error: {error}")
-    except Exception as error:
-        print(f"Could not read the PDF: {error}")
